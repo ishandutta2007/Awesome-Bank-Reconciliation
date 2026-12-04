@@ -1,28 +1,15 @@
-# Awesome-Bank-Reconciliation
-
-## Top Bank Reconciliation & Financial Close Software Ecosystem
-
-
-
 <div align="center">
 
+<img src="assets/banner.svg" alt="Awesome Bank Reconciliation Banner" width="100%" />
 
+<br/><br/>
 
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![Awesome](https://awesome.re)](https://github.com)
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Bank-Reconciliation?style=social)](https://github.com/ishandutta2007/Awesome-Bank-Reconciliation/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Bank-Reconciliation?style=social)](https://github.com/ishandutta2007/Awesome-Bank-Reconciliation/network/members)
+[![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -155,3 +142,54 @@ Below is a detailed comparison of commercial SaaS platforms for automated bank r
 | **[Numeric](https://www.numeric.io)** | **~$200M+ Valuation** ($38M+ raised, Series A led by Menlo Ventures) | 🤖 AI-native month-end close and cash reconciliation platform featuring automated transaction matching, AI flux explanations, and an MCP server for Claude/ChatGPT. | NetSuite, Sage Intacct, QuickBooks Online, Xero, Snowflake | **~$15,000/yr** median starting (scoped by transaction volume and seats) | **No permanent free tier**; custom guided trial and close workflow audit |
 
 | **[AutoRek](https://autorek.com)** | **Private / PE-Backed** (Backed by Scottish Equity Partners) | 🏦 End-to-end automated financial data management and reconciliation built for banking, insurance, payments, and asset management firms with complex regulatory rules. | SWIFT, ISO 20022, BAI2, custody feeds, ERP & PSP APIs | **~$25,000+/yr** starting (enterprise licensing based on transaction volume and modules) | **No permanent free tier**; tailored enterprise demo and data-matching workshop |
+
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### ⭐ Top Open-Source Repositories (Ranked by Stars)
+
+Below is a curated list of open-source ERP accounting modules, personal/business finance ledgers, and plain-text accounting tools with built-in bank reconciliation, **sorted by GitHub star count (descending)**:
+
+| Repository | Stars | Category | Key Reconciliation Features |
+|:---|:---|:---|:---|
+| **[frappe/erpnext](https://github.com/frappe/erpnext)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | 🏢 Open-Source ERP | Built-in Bank Reconciliation Tool, automated bank statement import (CSV/OFX/Plaid), rule-based voucher matching, and multi-currency clearance. |
+| **[firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii)** | [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) | 💸 Self-Hosted Finance | Double-entry personal/SMB finance manager with automated rule engines, CSV/OFX/CAMT.053 imports, and duplicate/transfer detection. |
+| **[actualbudget/actual](https://github.com/actualbudget/actual)** | [![GitHub stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers) | 📊 Local-First Budgeting | Local-first envelope budgeting & ledger with GoCardless/SimpleFIN bank syncing, rule-based auto-categorization, and statement reconciliation. |
+| **[akaunting/akaunting](https://github.com/akaunting/akaunting)** | [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) | 🧾 SMB Accounting | Free, open-source online accounting software for small businesses with bank feeds, transaction matching, and balance sheet reconciliation. |
+| **[Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr)** | [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers) | ⚙️ Modular ERP & CRM | Integrated bank & cash module supporting statement imports, manual/semi-automated bank-to-invoice reconciliation, and accounting exports. |
+| **[ledger/ledger](https://github.com/ledger/ledger)** | [![GitHub stars](https://img.shields.io/github/stars/ledger/ledger?style=social&color=white)](https://github.com/ledger/ledger/stargazers) | ⌨️ Plain-Text Accounting | Fast C++ command-line double-entry accounting system with strict balance assertions and scriptable bank statement verification. |
+| **[beancount/beancount](https://github.com/beancount/beancount)** | [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) | 🐍 Plain-Text Accounting | Python-based double-entry bookkeeping with `balance` directives, extensible Python importers (`beangulp`) for CSV/OFX/PDF bank statements, and Fava web UI. |
+| **[simonmichael/hledger](https://github.com/simonmichael/hledger)** | [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers) | 📘 Plain-Text Accounting | Haskell-based plain-text accounting with declarative CSV import rules, `--cleared` / `--unreconciled` reporting, and balance assertions. |
+| **[OCA/bank-statement-import](https://github.com/OCA/bank-statement-import)** | [![GitHub stars](https://img.shields.io/github/stars/OCA/bank-statement-import?style=social&color=white)](https://github.com/OCA/bank-statement-import/stargazers) | 🧩 Odoo OCA Modules | Community-maintained Odoo modules for importing `OFX`, `QIF`, `CAMT.053`, `MT940`, and `CSV` bank statements for automated reconciliation. |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Bank-Reconciliation&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Bank-Reconciliation&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Bank Reconciliation**! 🙏
+
+If you found this curated list helpful for your finance team, engineering workflow, or open-source stack:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new tools
+- 📢 **Share** it with your colleagues and finance/fintech community
+- ☕ **Buy me a coffee / Sponsor** on [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please feel free to submit a Pull Request to add new bank reconciliation SaaS platforms, open-source accounting projects, or financial messaging standards.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, valuations, and feature sets are provided for informational purposes based on publicly available data and may change over time. Always verify current terms directly with the respective vendor or project.
